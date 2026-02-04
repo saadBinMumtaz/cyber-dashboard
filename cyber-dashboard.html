@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Dashboard - Terminal</title>
+    <link rel="stylesheet" href="cyber-style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background Effects -->
+    <div class="background-effects">
+        <div class="grid-lines"></div>
+        <div class="floating-particle"></div>
+        <div class="floating-particle"></div>
+        <div class="floating-particle"></div>
+        <div class="floating-particle"></div>
+        <div class="floating-particle"></div>
+        <div class="scan-line"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Top Header -->
+        <header class="header">
+            <div class="logo">
+
+                <span class="logo-icon">◬</span>
+                <span class="logo-text">CYBER_TERMINAL</span>
+                <span class="status-dot"></span>
+
+            </div>
+            <div class="header-right">
+
+                <span class="time">23:47:12</span>
+                <span class="user">USER_X001</span>
+
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="content-grid">
+
+            <!-- Left Sidebar -->
+            <aside class="sidebar">
+                <div class="nav-section">
+                    <h3 class="section-title">// NAVIGATION</h3>
+                    <ul class="nav-list">
+                        <li class="nav-item active">
+                            <span class="nav-icon">▶</span>
+                            <span>DASHBOARD</span>
+                        </li>
+                        <li class="nav-item">
+
+                            <span class="nav-icon">◆</span>
+                            <span>SYSTEMS</span>
+
+                        </li>
+                        <li class="nav-item">
+
+                            <span class="nav-icon">◈</span>
+                            <span>ANALYTICS</span>
+
+                        </li>
+                        <li class="nav-item">
+
+                            <span class="nav-icon">◇</span>
+                            <span>NETWORK</span>
+
+                        </li>
+                        <li class="nav-item">
+
+                            <span class="nav-icon">◉</span>
+                            <span>SECURITY</span>
+
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="system-info">
+                    <h3 class="section-title">/// SYSTEM_STATUS</h3>
+                    <div class="info-line">
+
+                        <span>CPU:</span>
+                        <span class="value">47%</span>
+
+                    </div>
+                    <div class="info-line">
+
+                        <span>RAM:</span>
+                        <span class="value">8.2GB</span>
+
+                    </div>
+                    <div class="info-line">
+
+                        <span>NET:</span>
+                        <span class="value glow">ACTIVE</span>
+
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Dashboard Area -->
+            <main class="main-content">
+
+                <!-- Welcome Section -->
+                <div class="welcome-banner">
+                    <h1 class="banner-title">WELCOME TO THE GRID</h1>
+                    <p class="banner-subtitle">System initialized // Access granted</p>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">⬢</div>
+                        <div class="stat-info">
+                            <h3 class="stat-value">2,847</h3>
+                            <p class="stat-label">ACTIVE_NODES</p>
+                        </div>
+                        <div class="stat-pulse"></div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⬡</div>
+                        <div class="stat-info">
+                            <h3 class="stat-value">94.7%</h3>
+                            <p class="stat-label">UPTIME</p>
+                        </div>
+                        <div class="stat-pulse"></div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⬢</div>
+                        <div class="stat-info">
+                            <h3 class="stat-value">1.2TB</h3>
+                            <p class="stat-label">DATA_FLOW</p>
+                        </div>
+                        <div class="stat-pulse"></div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⬡</div>
+                        <div class="stat-info">
+
+                            <h3 class="stat-value">SECURE</h3>
+                            <p class="stat-label">STATUS</p>
+
+                        </div>
+                        <div class="stat-pulse"></div>
+                    </div>
+                </div>
+
+                <!-- Data Panels -->
+                <div class="panels-grid">
+
+                    <!-- Terminal Panel -->
+                    <div class="panel terminal-panel">
+                        <div class="panel-header">
+                            <span class="panel-title">/// TERMINAL</span>
+                            <span class="panel-status">●●●</span>
+                        </div>
+                        <div class="panel-content">
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">system --check</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="output">Checking systems...</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="output success">✓ All systems operational</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">network --scan</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="output">Scanning network nodes...</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="output">Found 2,847 active connections</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="cursor">_</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity Monitor -->
+                    <div class="panel activity-panel">
+                        <div class="panel-header">
+
+                            <span class="panel-title">/// ACTIVITY</span>
+                            <span class="panel-status">LIVE</span>
+
+                        </div>
+
+                        <div class="panel-content">
+                            <div class="activity-item">
+
+                                <span class="activity-time">23:47:08</span>
+                                <span class="activity-text">System scan completed</span>
+
+                            </div>
+                            <div class="activity-item">
+
+                                <span class="activity-time">23:46:52</span>
+                                <span class="activity-text">New connection established</span>
+
+                            </div>
+                            <div class="activity-item">
+
+                                <span class="activity-time">23:46:31</span>
+                                <span class="activity-text">Data transfer: 847MB</span>
+
+                            </div>
+                            <div class="activity-item">
+
+                                <span class="activity-time">23:45:19</span>
+                                <span class="activity-text">Security check passed</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Network Map -->
+                    <div class="panel network-panel">
+                        <div class="panel-header">
+
+                            <span class="panel-title">/// NETWORK_MAP</span>
+                            <span class="panel-status">SCANNING</span>
+
+                        </div>
+                        <div class="panel-content">
+                            <div class="network-grid">
+                                <div class="network-node node-1"></div>
+                                <div class="network-node node-2"></div>
+                                <div class="network-node node-3"></div>
+                                <div class="network-node node-4"></div>
+                                <div class="network-node node-5"></div>
+                                <div class="network-center"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+
+            <!-- Right Sidebar -->
+            <aside class="right-sidebar">
+
+                <!-- Alerts Panel -->
+                <div class="alerts-panel">
+                    <h3 class="section-title">/// ALERTS</h3>
+                    <div class="alert-item warning">
+                        <span class="alert-icon">⚠</span>
+                        <div class="alert-content">
+                            <p class="alert-title">High Traffic Detected</p>
+                            <p class="alert-time">2 min ago</p>
+                        </div>
+                    </div>
+                    <div class="alert-item success">
+
+                        <span class="alert-icon">✓</span>
+                        <div class="alert-content">
+
+                            <p class="alert-title">Backup Complete</p>
+                            <p class="alert-time">15 min ago</p>
+
+                        </div>
+                    </div>
+                    <div class="alert-item info">
+
+                        <span class="alert-icon">ⓘ</span>
+                        <div class="alert-content">
+
+                            <p class="alert-title">System Update Available</p>
+                            <p class="alert-time">1 hour ago</p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <h3 class="section-title">/// ACTIONS</h3>
+                    <button class="action-btn">
+                        <span class="btn-icon">⟳</span>
+                        <span>REFRESH</span>
+                    </button>
+                    <button class="action-btn">
+
+                        <span class="btn-icon">◉</span>
+                        <span>SCAN</span>
+                        
+                    </button>
+                    <button class="action-btn">
+                        <span class="btn-icon">⚙</span>
+                        <span>CONFIG</span>
+                    </button>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
