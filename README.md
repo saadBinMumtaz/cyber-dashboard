@@ -32,4 +32,4 @@ Muhammad saad Bin Mumtaz
 
 ---
 
-**Note**: This is a static dashboard. For real-time data, JavaScript would e integerated.
+**Note**: This is a static dashboard. For real-time data, JavaScript would be integerated.
